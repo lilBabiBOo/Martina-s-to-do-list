@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap');
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    overflow-x: hidden;
+}
+
+body {
+    background-color: rgb(221, 139, 201);
+    display: flex;
+    gap: 20px;
+    box-sizing: inherit;
+    font-family: "Bricolage Grotesque", Arial, Helvetica, sans-serif;
+    padding: 16px;
+    background-image: url("./sliki/8e7387fe7a4a48c17cfad9fbec6adfd8.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+h1 {
+    color: rgb(0, 0, 0);
+}
+
+p {
+    color: rgb(0, 0, 0);
+}
+
+h1 {
+    text-align: center;
+}
+
+.text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 100%;
+    overflow: hidden;
+    gap: 13px;
+    background-image: url("./sliki/Screenshot_5.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 20px;
+
+
+}
+button {
+    padding: 8px 40px;
+    border-color: rgba(221, 139, 201, 0.423);
+    border-radius: 17px;
+    cursor: pointer;
+    font-family: "Bricolage Grotesque", Arial, Helvetica, sans-serif;
+}
+
+img {
+    box-shadow: 5px 5px 15px 0px rgba(0, 0, 0, 0.25);
+}
+
+@media screen and (max-width:958px) {
+    body {
+        flex-direction: column;
+        align-items: center;
+
+        p {
+            text-align: center;
+            width: min(84ch, 100%);
+        }
+    }
+}
+
+@media screen and (max-width: 705px) {
+    body {
+        .image {
+            width: 100%;
+        }
+
+        img {
+            width: 100%;
+        }
+    }
+}
